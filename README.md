@@ -1,0 +1,1 @@
+Compares scheduled font subsetting crontab entries read from environment variables and prints a unified diff with strict exit status codes.
